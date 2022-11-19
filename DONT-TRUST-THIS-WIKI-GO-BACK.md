@@ -1,8 +1,26 @@
-Welcome to the FNF-Unwritten-Tragedy wiki!
+ojdof
+d
+f
+f
+
+g
+g
+to the FNF-Unwritten-Tragedy wiki!
 
 Use this wiki ig https://github.com/VsFoxaTeam/FNF-Unfulfilled-Journey-Foxa-Engine/wiki
 because im too lazy to recreate it on this new fork
+kf
 
+![75648F94-C6FE-4986-B5A6-F2C89038D9A2](https://user-images.githubusercontent.com/62410083/202871182-9125a499-ae9d-4406-bf47-760380687590.jpeg)
+
+f
+f
+g
+j
+j
+
+d
+w
 DONT TRUST HIM
 
 DONT TRUST HIM
@@ -92,11 +110,17 @@ DONT TRUST HIM
 
 DONT TRUST HIM
 
-DONT TRUST HIM
+![3B1587AA-0D59-4BCD-BFA6-4B3E57439E86](https://user-images.githubusercontent.com/62410083/202871201-03337637-fe60-421d-b2ab-f9b9ece05339.png)
+
 
 DONT TRUST HIM
 
 DONT TRUST HIM
+
+DONT TRUST HIM
+
+![45EF1C51-BAE5-4783-90B4-07B534F3D522](https://user-images.githubusercontent.com/62410083/202871197-88814c17-ab52-4cbd-89fc-92faa2c00353.jpeg)
+
 
 DONT TRUST HIM
 
