@@ -61,6 +61,12 @@ DONT TRUST HIM
 
 DONT TRUST HIM
 
+dont trust this guy below
+
+![D4E094E3-BAC5-451B-A5C3-812E9F21B68E](https://user-images.githubusercontent.com/62410083/202871141-fc231af1-c983-46e1-b443-398c75b9d5f0.jpeg)
+
+OR ELSE
+
 DONT TRUST HIM
 
 DONT TRUST HIM
